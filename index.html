@@ -3,11 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guess Numbers
-        
-    </title>
+    <title>Advanced Guess Game</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    
+<body class="body">
+
+    <div class="nav">
+        <div class="playAgain">Play Again</div>
+        <div class="range">
+            <input type="number" id="min" value="1">
+            <span>to</span>
+            <input type="number" id="max" value="20">
+            <button class="setRange">Set Range</button>
+        </div>
+    </div>
+
+    <div class="correctNumber">
+        <h1>?</h1>
+    </div>
+
+    <div class="core">
+        <div class="chooseN">
+            <input type="number" placeholder="Guess" class="number">
+            <input type="button" value="Check" class="check">
+        </div>
+
+        <div class="status">
+            <h3 class="text">Start guessing...</h3>
+            <br>
+            <h3>Score: <b class="score">20</b></h3>
+            <h3>Highscore: <b class="high">0</b></h3>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
